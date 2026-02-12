@@ -1,0 +1,174 @@
+/* RESET */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Inter', system-ui, sans-serif;
+}
+
+/* FUNDO MATEMÁTICO */
+body {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  background-color: #0f172a;
+  background-image:
+    linear-gradient(90deg, rgba(255, 255, 255, 0.03) 1px, transparent 1px),
+    linear-gradient(rgba(255, 255, 255, 0.03) 1px, transparent 1px);
+  background-size: 40px 40px;
+
+  color: #fff;
+}
+
+/* CONTAINER */
+.container {
+  background: rgba(15, 23, 42, 0.85);
+  backdrop-filter: blur(12px);
+  padding: 30px;
+  border-radius: 20px;
+  box-shadow:
+    0 20px 50px rgba(0, 0, 0, 0.6),
+    inset 0 0 0 1px rgba(255, 255, 255, 0.05);
+}
+
+/* TÍTULO */
+.container h1 {
+  text-align: center;
+  margin-bottom: 20px;
+  font-weight: 700;
+  letter-spacing: 1px;
+  color: #38bdf8;
+}
+
+/* TABELA */
+.calculadora {
+  border-collapse: separate;
+  border-spacing: 10px;
+}
+
+/* DISPLAY */
+.display {
+  width: 100%;
+  height: 70px;
+  border-radius: 12px;
+  border: none;
+  padding: 15px;
+  font-size: 2rem;
+  text-align: right;
+  background: #020617;
+  color: #22d3ee;
+  box-shadow: inset 0 0 10px rgba(0, 0, 0, 0.8);
+}
+
+/* BOTÕES */
+.btn {
+  width: 70px;
+  height: 60px;
+  border-radius: 14px;
+  border: none;
+  font-size: 1.3rem;
+  font-weight: 600;
+  cursor: pointer;
+
+  background: linear-gradient(145deg, #1e293b, #0f172a);
+  color: #e5e7eb;
+
+  box-shadow:
+    0 6px 15px rgba(0, 0, 0, 0.6),
+    inset 0 0 0 1px rgba(255, 255, 255, 0.05);
+
+  transition: all 0.2s ease;
+}
+
+/* BOTÃO DELETE */
+.btn-del {
+  background: linear-gradient(145deg, #ef4444, #b91c1c);
+  color: #fff;
+  font-weight: 700;
+
+  box-shadow:
+    0 8px 25px rgba(239, 68, 68, 0.5),
+    inset 0 0 0 1px rgba(255, 255, 255, 0.1);
+
+  transition: all 0.2s ease;
+}
+/* BOTÃO CLEAR */
+.btn-clear {
+  background: linear-gradient(145deg, #f59e0b, #d97706);
+  color: #020617;
+  font-weight: 700;
+
+  box-shadow:
+    0 8px 25px rgba(245, 158, 11, 0.45),
+    inset 0 0 0 1px rgba(255, 255, 255, 0.15);
+
+  transition: all 0.2s ease;
+}
+
+.btn-clear:hover {
+  background: linear-gradient(145deg, #fbbf24, #f59e0b);
+  transform: translateY(-2px);
+}
+
+.btn-clear:active {
+  transform: scale(0.95);
+  box-shadow: inset 0 5px 10px rgba(0, 0, 0, 0.6);
+}
+
+.btn-del:hover {
+  background: linear-gradient(145deg, #f87171, #dc2626);
+  transform: translateY(-2px);
+}
+
+.btn-del:active {
+  transform: scale(0.95);
+  box-shadow: inset 0 5px 10px rgba(0, 0, 0, 0.6);
+}
+
+/* HOVER */
+.btn:hover {
+  transform: translateY(-2px);
+  background: linear-gradient(145deg, #334155, #1e293b);
+}
+
+/* CLICK */
+.btn:active {
+  transform: scale(0.95);
+  box-shadow: inset 0 5px 10px rgba(0, 0, 0, 0.7);
+}
+
+/* BOTÕES NUMÉRICOS */
+.btn-num {
+  color: #f8fafc;
+}
+
+/* BOTÕES OPERADORES */
+.btn-num:not(:is(:contains("0"), :contains("1"), :contains("2"))) {
+  color: #38bdf8;
+}
+
+/* BOTÃO IGUAL */
+.btn-eq {
+  background: linear-gradient(145deg, #22d3ee, #0284c7);
+  color: #020617;
+  font-size: 1.5rem;
+  box-shadow: 0 10px 30px rgba(34, 211, 238, 0.5);
+}
+
+.btn-eq:hover {
+  background: linear-gradient(145deg, #38bdf8, #0ea5e9);
+}
+
+/* RESPONSIVO */
+@media (max-width: 480px) {
+  .btn {
+    width: 60px;
+    height: 55px;
+  }
+
+  .display {
+    font-size: 1.6rem;
+  }
+}
